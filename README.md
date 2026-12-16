@@ -21,6 +21,13 @@ language:
 
 本仓库发布“习近平”音色的语音克隆模型，同时提供 GPT-SoVITS V2ProPlus 与 RVC v2 两套权重，以及可直接装入 GSV Mobile 3.2.1 的 `.gsvm` 声音包。用途限定在**深度伪造检测、语音身份鉴别、反欺诈与内容安全研究**等防御性方向。
 
+## 证据与文档
+
+- [MODEL_EVALUATION.md](MODEL_EVALUATION.md) — 质量验收框架与证据现状（当前 L2 → L3）
+- [TRAINING_REPORT.md](TRAINING_REPORT.md) — 训练报告（配置、数据、轮次、已知问题）
+- [EVALUATION_REPORT.md](EVALUATION_REPORT.md) — 评测报告（已测指标与待补指标）
+- [REPRODUCIBILITY.md](REPRODUCIBILITY.md) — 可复现性报告（SHA256、环境、推理步骤）
+
 ## 训练条件
 
 | 项目 | 值 |
