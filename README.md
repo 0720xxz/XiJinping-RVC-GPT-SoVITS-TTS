@@ -1,6 +1,5 @@
 ---
-license: other
-license_name: defensive-research-only
+license: mit
 tags:
   - voice-cloning
   - deepfake-detection
@@ -46,6 +45,10 @@ language:
 - 禁止用于冒充他人、诈骗、伪造言论、制造或传播虚假信息，或任何违法用途。
 - 用本模型合成的音频属于深度合成内容，对外发布时按《互联网信息服务深度合成管理规定》等法规显著标识。
 - 训练素材来自公开讲话与影视录音；音色对应真实人物，仓库维护者不代表其本人或相关权利人。权利人提出异议即刻下架。
+
+## 许可
+
+代码、文档与模型权重以 MIT License 发布，全文见 [LICENSE](LICENSE)。上述「用途与限制」为使用声明，不构成 MIT 许可的附加条款。
 
 ## 文件分布
 
