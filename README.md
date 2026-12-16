@@ -11,7 +11,7 @@ language:
   - zh
 ---
 
-# Xingjinping-RVC-GPT-SoVITS-TTS
+# XiJinping-RVC-GPT-SoVITS-TTS
 
 习近平语音克隆模型 — GPT-SoVITS V2ProPlus + RVC v2
 
@@ -43,7 +43,7 @@ language:
 ## 文件分布
 
 - GitHub（本仓库）：说明文档、试听 WAV、`SHA256SUMS.txt`；`.pth` / `.ckpt` 权重以 Git LFS 存放，克隆后执行 `git lfs pull`。
-- Hugging Face：<https://huggingface.co/0720xxz/Xingjinping-RVC-GPT-SoVITS-TTS> —— 完整文件（含 Android 的 `.gsvm` 大文件）。
+- Hugging Face：<https://huggingface.co/0720xxz/XiJinping-RVC-GPT-SoVITS-TTS> —— 完整文件（含 Android 的 `.gsvm` 大文件）。
 
 ## 电脑端（GPT-SoVITS V2ProPlus）
 
