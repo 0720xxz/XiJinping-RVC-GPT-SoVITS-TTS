@@ -1,10 +1,40 @@
-# xjp-voice — 习近平 GPT-SoVITS V2ProPlus 语音权重
+---
+license: other
+license_name: defensive-research-only
+tags:
+  - voice-cloning
+  - deepfake-detection
+  - speech-synthesis
+  - gpt-sovits
+  - rvc
+language:
+  - zh
+---
+
+# Xingjinping-RVC-GPT-SoVITS-TTS
+
+习近平语音克隆模型 — GPT-SoVITS V2ProPlus + RVC v2
 
 公开仓库 · **防御性研究用途 / Defensive research use only**
 
-## 用途与限制
+## 简介
 
-本仓库保存 AI 合成语音模型权重，用于**深度伪造检测、语音身份鉴别、反欺诈与内容安全研究**等防御性目的。
+本仓库发布“习近平”音色的语音克隆模型，同时提供 GPT-SoVITS V2ProPlus 与 RVC v2 两套权重，以及可直接装入 GSV Mobile 3.2.1 的 `.gsvm` 声音包。用途限定在**深度伪造检测、语音身份鉴别、反欺诈与内容安全研究**等防御性方向。
+
+## 训练条件
+
+| 项目 | 值 |
+| --- | --- |
+| 训练框架 | GPT-SoVITS v2（V2ProPlus 权重）；RVC v2 |
+| 训练硬件 | 单卡 RTX 4090D 24 GB（训练占用 5–8 GB）；RVC 阶段用 A800 80 GB |
+| 训练环境 | torch 2.1.2+cu121、transformers 4.49.0、x_transformers 1.38.0、librosa 0.10.2 |
+| 训练数据 | 公开讲话录音，VAD 切分，funasr paraformer-zh 自动标注 |
+| 数据规模 | v3 切分 1517 段（对照音色 1909 段） |
+| 交付权重 | GPT `wen3-e16.ckpt`（16 epoch）；SoVITS `Xi_e12_s2292.pth`（e12 / step 2292） |
+| 采样率 | GPT-SoVITS 32 kHz 特征；RVC 48 kHz |
+| 声纹实测 | 开发期 resemblyzer 余弦 0.8206（v1），同人真实录音组内基线 0.8962 |
+
+## 用途与限制
 
 - 禁止用于冒充他人、诈骗、伪造言论、制造或传播虚假信息，或任何违法用途。
 - 用本模型合成的音频属于深度合成内容，对外发布时按《互联网信息服务深度合成管理规定》等法规显著标识。
@@ -13,7 +43,7 @@
 ## 文件分布
 
 - GitHub（本仓库）：说明文档、试听 WAV、`SHA256SUMS.txt`；`.pth` / `.ckpt` 权重以 Git LFS 存放，克隆后执行 `git lfs pull`。
-- Hugging Face 私有仓库：<https://huggingface.co/0720xxz/rcv-xijinping-voice-clone> —— 完整文件（含 Android 的 `.gsvm` 大文件）。
+- Hugging Face：<https://huggingface.co/0720xxz/Xingjinping-RVC-GPT-SoVITS-TTS> —— 完整文件（含 Android 的 `.gsvm` 大文件）。
 
 ## 电脑端（GPT-SoVITS V2ProPlus）
 
