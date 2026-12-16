@@ -1,6 +1,6 @@
 # xjp-voice — 习近平 GPT-SoVITS V2ProPlus 语音权重
 
-私有仓库 · **防御性研究用途 / Defensive research use only**
+公开仓库 · **防御性研究用途 / Defensive research use only**
 
 ## 用途与限制
 
