@@ -1,0 +1,6 @@
+GSV Mobile 3.2.1 · AI 合成 · 最终选用版本
+请在合成界面将语速设为 0.85，以此为准。
+电视剧版邓小平 Dplus_e16.gsvm 配 Dplus_e16.qnn.gsvm（试听 Dplus_e16-85.wav）
+习近平 Xi_e12.gsvm 配 Xi_e12.qnn.gsvm（试听 Xi_e12-85.wav）
+两套共用 Dplus_e16-pipeline.qnn.gsvm。请先加载对应 CPU 声音包，再用 QNN 入口导入共用组件和声音附件。
+同一句 0.85 倍速试听的声纹余弦相似度分别为 0.8277、0.8312。未做手机 NPU 实测。

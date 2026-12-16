@@ -1,0 +1,4 @@
+Correction to GSV-FINAL-085.txt for GSV Mobile 3.2.1
+QNN V2PP requires speed 1.0. Adjust playback speed after synthesis or use CPU for synthesis speed control.
+Xi_e12 AI samples: 0.80, 0.75, 0.70 vs original 0.85. Dplus_e16 stays at 0.85 on CPU.
+Samples synthesized on server. Phone NPU not tested.
