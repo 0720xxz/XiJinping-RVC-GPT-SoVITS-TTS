@@ -80,3 +80,11 @@ NPU 另需两套声音共用的 `Dplus_e16-pipeline.qnn.gsvm`，见 Hugging Face
 ## 文件清单
 
 见 `SHA256SUMS.txt`。原始交付索引见 `GSV-INDEX.md`。
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.0720xxz.com/x/vnum?theme=dark&v=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.0720xxz.com/x/vnum?theme=light&v=6" />
+    <img src="https://ghstats.0720xxz.com/x/vnum?theme=dark&v=6" alt="访客" />
+  </picture>
+</div>
